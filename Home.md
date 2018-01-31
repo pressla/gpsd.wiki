@@ -11,3 +11,5 @@ The vYacht box with the open source GPSD allowed to manipulate the incoming 0183
 GPSD will distribute the new signal to TCPIP,wifi and also to the N2k Bus, where all other calulations such as TWS or laylines are based on the correct AWA now.
 
 ![](https://github.com/pressla/gpsd/blob/master/Screenshot%20from%202018-01-31%2020-45-32.png?raw=true)
+
+![](https://github.com/pressla/gpsd/blob/master/Screenshot%20from%202018-01-31%2021-02-34.png?raw=true)
